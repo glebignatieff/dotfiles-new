@@ -74,7 +74,11 @@ plugins=(git
     zsh-autosuggestions
     zsh-syntax-highlighting
     zsh-vi-mode
+    kubectl
 )
+
+# Configuring zsh-vi-mode plugin not to conflict with fzf key-bindings
+export ZVM_INIT_MODE=sourcing
 
 source $ZSH/oh-my-zsh.sh
 
@@ -119,3 +123,12 @@ source $HOME/.fzf/key-bindings.zsh
 
 # Zoxide
 eval "$(zoxide init zsh)"
+
+# git worktree fuzzy helper
+wt() {
+  local dir
+  dir=$(git worktree list --porcelain \
+    | awk '/^worktree /{print $2}' \
+    | fzf --prompt="worktree> ") || return
+  cd "$dir"
+}
