@@ -16,6 +16,7 @@ brew "jq"
 brew "ripgrep"
 brew "tree"
 brew "zoxide"
+brew "dust"
 
 # Docker tools
 brew "dive"
