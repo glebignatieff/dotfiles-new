@@ -23,8 +23,7 @@
     ~/.oh-my-zsh/custom/plugins/zsh-vi-mode: zsh/zsh-vi-mode
     ~/.fzf/completion.zsh: fzf/shell/completion.zsh
     ~/.fzf/key-bindings.zsh: fzf/shell/key-bindings.zsh
-    ~/.config/nvim: nvim/AstroNvim
-    ~/.config/nvim/lua/user: nvim/user
+    ~/.config/nvim: nvim/config
     ~/.gnupg/gpg-agent.conf:
       if: '[ `uname` = Darwin ]'
       path: gnupg/gpg-agent.conf
